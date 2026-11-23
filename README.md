@@ -20,11 +20,6 @@ Jim Huselton's Wishlist
 # Video Games
 
 ## Nintendo Switch 2
-### Accessories
-<!-- - [Memory, 256 GB](https://www.dekudeals.com/items/256gb-microsdxc-express-card) -->
-- [Joy-lock Grips](https://dbrand.com/shop/killswitch/nintendo-switch-2-joy-con-grips?options=grips#buy)
-- [Piranha Plant Camera](https://www.dekudeals.com/items/hori-piranha-plant-camera-for-nintendo-switch-2)
-
 ### Games
 - [Yoshi and the Mysterious Book](https://www.costco.com/p/-/yoshi-and-the-mysterious-book-nintendo-switch-2/4201008072?langId=-1)
 - [Star Fox](https://www.dekudeals.com/items/star-fox)
@@ -36,6 +31,12 @@ Jim Huselton's Wishlist
 ### Amiibo
 - [Mineru's Construct](https://www.dekudeals.com/items/amiibo-minerus-construct-tears-of-the-kingdom-the-legend-of-zelda-series)
 - [Leon S. Kennedy](https://www.dekudeals.com/items/amiibo-leon-s-kennedy-resident-evil-series)
+
+### Accessories
+<!-- - [Memory, 256 GB](https://www.dekudeals.com/items/256gb-microsdxc-express-card) -->
+- [Joy-lock Grips](https://dbrand.com/shop/killswitch/nintendo-switch-2-joy-con-grips?options=grips#buy)
+- [Piranha Plant Camera](https://www.dekudeals.com/items/hori-piranha-plant-camera-for-nintendo-switch-2)
+
 ### Gift Cards
 - [Nintendo Gift Cards](https://www.costco.com/p/-/nintendo-eshop-four-25-egift-cards/4000152900?langId=-1)
 
