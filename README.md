@@ -33,7 +33,8 @@ Jim Huselton's Wishlist
 - [Leon S. Kennedy](https://www.dekudeals.com/items/amiibo-leon-s-kennedy-resident-evil-series)
 
 ### Accessories
-<!-- - [Memory, 256 GB](https://www.dekudeals.com/items/256gb-microsdxc-express-card) -->
+- [Memory, 256 GB](https://www.dekudeals.com/items/256gb-microsdxc-express-card)
+- [Ergonomic Controllers](https://aknes.com/products/mobapad-m12s-for-joy-con-2?variant=43477535850609&sca_ref=9036047.XCbrtpZynoNKEAcs)
 - [Joy-lock Grips](https://dbrand.com/shop/killswitch/nintendo-switch-2-joy-con-grips?options=grips#buy)
 - [Piranha Plant Camera](https://www.dekudeals.com/items/hori-piranha-plant-camera-for-nintendo-switch-2)
 
