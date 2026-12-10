@@ -21,6 +21,7 @@ Jim Huselton's Wishlist
 
 ## Nintendo Switch 2
 ### Games
+- [Professor Layton and The New World of Steam](https://www.dekudeals.com/items/professor-layton-and-the-new-world-of-steam)
 - [Yoshi and the Mysterious Book](https://www.costco.com/p/-/yoshi-and-the-mysterious-book-nintendo-switch-2/4201008072?langId=-1)
 - [Star Fox](https://www.dekudeals.com/items/star-fox)
 - [Another Code: Recollection](https://www.dekudeals.com/items/another-code-recollection)
