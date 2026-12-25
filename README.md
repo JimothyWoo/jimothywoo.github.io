@@ -33,7 +33,6 @@ Jim Huselton's Wishlist
 ### Accessories
 - [Memory, 256 GB](https://www.dekudeals.com/items/256gb-microsdxc-express-card)
 - [Ergonomic Controllers](https://aknes.com/products/mobapad-m12s-for-joy-con-2?variant=43477535850609&sca_ref=9036047.XCbrtpZynoNKEAcs)
-- [Joy-lock Grips](https://dbrand.com/shop/killswitch/nintendo-switch-2-joy-con-grips?options=grips#buy)
 
 ### Gift Cards
 - [Nintendo Gift Cards](https://www.costco.com/p/-/nintendo-eshop-four-25-egift-cards/4000152900?langId=-1)
