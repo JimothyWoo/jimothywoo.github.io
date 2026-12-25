@@ -22,22 +22,18 @@ Jim Huselton's Wishlist
 ## Nintendo Switch 2
 ### Games
 - [Professor Layton and The New World of Steam](https://www.dekudeals.com/items/professor-layton-and-the-new-world-of-steam)
-- [Yoshi and the Mysterious Book](https://www.costco.com/p/-/yoshi-and-the-mysterious-book-nintendo-switch-2/4201008072?langId=-1)
 - [Star Fox](https://www.dekudeals.com/items/star-fox)
 - [Another Code: Recollection](https://www.dekudeals.com/items/another-code-recollection)
 - [Pokémon Legends: Arceus](https://www.dekudeals.com/items/pokemon-legends-arceus)
 - [DRAGON QUEST I & II HD-2D Remake](https://www.dekudeals.com/items/dragon-quest-i-and-ii-hd-2d-remake?platform=switch)
-- [Kirby Air Riders](https://www.costco.com/p/-/kirby-air-riders-nintendo-switch-2/4000404894?langId=-1)
   
 ### Amiibo
-- [Mineru's Construct](https://www.dekudeals.com/items/amiibo-minerus-construct-tears-of-the-kingdom-the-legend-of-zelda-series)
 - [Leon S. Kennedy](https://www.dekudeals.com/items/amiibo-leon-s-kennedy-resident-evil-series)
 
 ### Accessories
 - [Memory, 256 GB](https://www.dekudeals.com/items/256gb-microsdxc-express-card)
 - [Ergonomic Controllers](https://aknes.com/products/mobapad-m12s-for-joy-con-2?variant=43477535850609&sca_ref=9036047.XCbrtpZynoNKEAcs)
 - [Joy-lock Grips](https://dbrand.com/shop/killswitch/nintendo-switch-2-joy-con-grips?options=grips#buy)
-- [Piranha Plant Camera](https://www.dekudeals.com/items/hori-piranha-plant-camera-for-nintendo-switch-2)
 
 ### Gift Cards
 - [Nintendo Gift Cards](https://www.costco.com/p/-/nintendo-eshop-four-25-egift-cards/4000152900?langId=-1)
